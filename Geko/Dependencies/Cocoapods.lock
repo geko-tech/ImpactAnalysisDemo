@@ -1,0 +1,6 @@
+https://cdn.cocoapods.org/:
+  pods:
+    Alamofire:
+      hash: bd5e7b23a1a750975288482c1831d71e74415f86
+      version: 5.11.0
+  type: cdn
