@@ -1,0 +1,19 @@
+# SPM
+.swiftpm
+.build/
+
+# Geko
+.geko
+**/Derived/**
+Geko/Dependencies/**
+!Geko/Dependencies/Cocoapods.lock
+
+# Xcode
+*.xcworkspace
+*.xcodeproj
+
+### macOS ###
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
